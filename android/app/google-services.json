@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "305593525784",
+    "project_id": "citistyle-d330b",
+    "storage_bucket": "citistyle-d330b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305593525784:android:1a25e028a63e66e00a056d",
+        "android_client_info": {
+          "package_name": "com.krishnatech.apr25.citi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp2q9sug5z7CUwUi__1-7VyzNcz9Dfr6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
